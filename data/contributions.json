@@ -2,41 +2,6 @@
   "username": "ludodelot",
   "days": [
     {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
-    {
       "date": "2025-12-21",
       "count": 0,
       "level": 0
@@ -1818,7 +1783,7 @@
     },
     {
       "date": "2026-12-12",
-      "count": 22,
+      "count": 23,
       "level": 2
     },
     {
@@ -1853,19 +1818,24 @@
     },
     {
       "date": "2026-12-19",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 3,
       "level": 1
     }
   ],
   "stats": {
-    "total": 1908,
-    "longest_streak": 104,
-    "current_streak": 104,
+    "total": 1914,
+    "longest_streak": 105,
+    "current_streak": 105,
     "best_day": {
       "date": "2026-12-05",
       "count": 360
     },
-    "last_active": "2026-12-19",
-    "generated_at": "2026-12-19T12:26:34.057360Z"
+    "last_active": "2026-12-20",
+    "generated_at": "2026-12-20T12:33:01.788205Z"
   }
 }
