@@ -2,41 +2,6 @@
   "username": "ludodelot",
   "days": [
     {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
-    {
       "date": "2025-12-28",
       "count": 0,
       "level": 0
@@ -1348,17 +1313,17 @@
     },
     {
       "date": "2026-09-16",
-      "count": 36,
+      "count": 31,
       "level": 2
     },
     {
       "date": "2026-09-17",
-      "count": 8,
+      "count": 7,
       "level": 1
     },
     {
       "date": "2026-09-18",
-      "count": 3,
+      "count": 2,
       "level": 1
     },
     {
@@ -1373,7 +1338,7 @@
     },
     {
       "date": "2026-09-21",
-      "count": 20,
+      "count": 19,
       "level": 1
     },
     {
@@ -1853,19 +1818,24 @@
     },
     {
       "date": "2026-12-26",
-      "count": 2,
+      "count": 47,
+      "level": 3
+    },
+    {
+      "date": "2026-12-27",
+      "count": 3,
       "level": 1
     }
   ],
   "stats": {
-    "total": 1950,
-    "longest_streak": 111,
-    "current_streak": 111,
+    "total": 1990,
+    "longest_streak": 112,
+    "current_streak": 112,
     "best_day": {
       "date": "2026-12-05",
       "count": 360
     },
-    "last_active": "2026-12-26",
-    "generated_at": "2026-12-26T13:22:52.704419Z"
+    "last_active": "2026-12-27",
+    "generated_at": "2026-12-27T13:32:52.318775Z"
   }
 }
